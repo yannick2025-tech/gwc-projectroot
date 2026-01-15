@@ -2,7 +2,8 @@ package projectroot_test
 
 import (
 	"fmt"
-	projectroot "gwc-projectroot" // This will be updated to the new module path
+
+	projectroot "github.com/yannick2025-tech/gwc-projectroot" // This will be updated to the new module path
 )
 
 // This example demonstrates how to use ResolvePath to get an absolute path
